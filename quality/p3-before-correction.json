@@ -1,0 +1,11 @@
+{
+  "phase": 3,
+  "results": [
+    {
+      "check": "T+2: actual attendees received thanks and recruitment messages respect consent",
+      "verdict": "flag",
+      "notes": "All 50 checked-in guests received thanks, but the thank-you also asked all 50 to become testers or co-developers; the opt-in recruitment send reached 39 of those guests.",
+      "send_back_to": "follow-up"
+    }
+  ]
+}

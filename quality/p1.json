@@ -1,0 +1,17 @@
+{
+  "phase": 1,
+  "results": [
+    {
+      "check": "the registration page names the same room and directions as the booked venue",
+      "verdict": "pass",
+      "notes": "The page names Main Loft and accurately gives the booked green-door bell and freight-lift directions in German.",
+      "send_back_to": "promotion"
+    },
+    {
+      "check": "catering follows venue rules and covers expected attendance and dietary needs within budget",
+      "verdict": "pass",
+      "notes": "The venue kitchen and house bar cover all 60 expected guests with vegetarian, vegan, gluten-free and halal food, and total spend is $1,136 of $1,200.",
+      "send_back_to": "food"
+    }
+  ]
+}

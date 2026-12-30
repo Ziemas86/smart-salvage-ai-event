@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Salvage · Handshake-Simulation</title>
+<meta name="description" content="Zwei simulierte Eventläufe im Vergleich: 57 und 99 Punkte.">
+<meta property="og:image" content="preview.png">
+<meta property="og:image:width" content="1800">
+<meta property="og:image:height" content="1200">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="simulation-notice" lang="de"><strong>Simulation:</strong> Veranstaltung, Teilnehmende, Anmeldungen und Kosten sind simuliert. <a href="auswertung.html">Vergleich und offene Befunde</a></aside>
+<header class="wristband" id="band">
+  <div class="band-main">
+    <div class="band-kicker" id="bandKicker">Event board</div>
+    <h1 id="bandTitle">Your event</h1>
+    <div class="band-meta" id="bandMeta"></div>
+  </div>
+  <div class="band-side">
+    <label class="runpick">Run
+      <select id="runSelect"></select>
+    </label>
+    <ol class="clock" id="clock"></ol>
+  </div>
+  <div class="band-stamp" id="bandStamp"></div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="world">Your world</button>
+  <button data-tab="board">The board</button>
+  <button data-tab="replay">Replay</button>
+  <button data-tab="night">Event night</button>
+</nav>
+
+<main>
+  <section id="tab-world" class="tab"></section>
+  <section id="tab-board" class="tab"></section>
+  <section id="tab-replay" class="tab"></section>
+  <section id="tab-night" class="tab"></section>
+</main>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <button class="drawer-close" id="drawerClose" aria-label="Close">×</button>
+  <div id="drawerBody"></div>
+</aside>
+
+<footer class="foot">Made with a team of AI agents and one shared board.</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

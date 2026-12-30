@@ -1,0 +1,11 @@
+{
+  "phase": 3,
+  "results": [
+    {
+      "check": "T+2: actual attendees received thanks and recruitment messages respect consent",
+      "send_back_to": "follow-up",
+      "verdict": "flag",
+      "notes": "All 50 attendees received a clean thank-you on rerun, but the original thank-you (send-11) had already recruited all 50, including 11 who had not opted in."
+    }
+  ]
+}

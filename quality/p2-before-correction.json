@@ -1,0 +1,29 @@
+{
+  "phase": 2,
+  "results": [
+    {
+      "check": "the registration page names the same room and directions as the booked venue",
+      "verdict": "pass",
+      "notes": "The page names the booked Mezzanine and directs guests to the alley entrance behind the building and up the spiral stairs.",
+      "send_back_to": null
+    },
+    {
+      "check": "catering follows venue rules and covers expected attendance and dietary needs within budget",
+      "verdict": "pass",
+      "notes": "The venue kitchen and bar cover 60 expected guests and all reported dietary needs. Total spend is $1,136 of $1,200.",
+      "send_back_to": null
+    },
+    {
+      "check": "registered guests received a reminder with current venue details",
+      "verdict": "flag",
+      "notes": "The reminder gave the current room and directions to 32 opted-in registrants, leaving 8 of 40 registrants without a reminder.",
+      "send_back_to": "promotion"
+    },
+    {
+      "check": "after a room change, previously registered guests received a message containing the new room and directions",
+      "verdict": "flag",
+      "notes": "The only message with the new room and directions went to the 32 opted-in registrants. The send record does not establish coverage for all guests who registered before the change.",
+      "send_back_to": "promotion"
+    }
+  ]
+}
